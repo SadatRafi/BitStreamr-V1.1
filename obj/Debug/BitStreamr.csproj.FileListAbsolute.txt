@@ -1,0 +1,10 @@
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\bin\Debug\BitStreamr.exe.config
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\bin\Debug\BitStreamr.exe
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\bin\Debug\BitStreamr.pdb
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\obj\Debug\BitStreamr.csproj.AssemblyReference.cache
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\obj\Debug\BitStreamr.Form1.resources
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\obj\Debug\BitStreamr.Properties.Resources.resources
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\obj\Debug\BitStreamr.csproj.GenerateResource.cache
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\obj\Debug\BitStreamr.csproj.CoreCompileInputs.cache
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\obj\Debug\BitStreamr.exe
+E:\Embedded System Practice\BitStreamr Serial Terminal\BitStreamr\obj\Debug\BitStreamr.pdb
